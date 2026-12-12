@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111b1e" />
+    <title>Lofi World — Procedural Terrain Core</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Procedural world foundation</p>
+        <h1>Lofi World</h1>
+        <p class="lede">A dependency-free terrain and first-person movement foundation, extracted from Reina Roja and ready to scale.</p>
+      </section>
+      <section class="viewer" aria-label="Interactive terrain preview">
+        <canvas id="world" width="1280" height="720" aria-label="Procedural terrain preview"></canvas>
+        <div class="hud">
+          <span id="biome">Loading terrain…</span>
+          <span id="coordinates"></span>
+        </div>
+        <div class="reticle" aria-hidden="true">+</div>
+        <div class="help">Click to capture mouse · WASD / arrows to move · Shift to run · Space to jump</div>
+      </section>
+      <section class="details">
+        <article><h2>World generator</h2><p>Seeded multi-octave continents, rivers, dramatic ridges, climate biomes, terrain chunks, palettes and day lighting.</p></article>
+        <article><h2>Player mechanics</h2><p>Injected collision and floor queries with original walk, run, jump, yaw/pitch, camera bob and viewmodel sway constants.</p></article>
+        <article><h2>Deploy anywhere</h2><p>Pure browser ES modules. This Vercel-ready preview has no build step and no runtime dependencies.</p></article>
+      </section>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
